@@ -1,0 +1,17 @@
+# Claude Code (internal, not for sharing)
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# OS
+.DS_Store
